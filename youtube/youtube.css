@@ -1,0 +1,61 @@
+
+/* =================================
+   FOCUSGUARD YOUTUBE FILTER
+   ================================= */
+
+/* Hide Shorts navigation */
+html.focusguard-active a[href^="/shorts"],
+html.focusguard-active a[href*="/shorts/"],
+html.focusguard-active ytd-guide-entry-renderer a[href="/shorts"],
+html.focusguard-active ytd-mini-guide-entry-renderer a[href="/shorts"] {
+  display: none !important;
+}
+
+/* Hide Shorts shelves */
+html.focusguard-active ytd-reel-shelf-renderer,
+html.focusguard-active ytd-reel-video-renderer,
+html.focusguard-active ytd-shorts,
+html.focusguard-active ytd-rich-shelf-renderer[is-shorts] {
+  display: none !important;
+}
+
+/* Hide Shorts search results */
+html.focusguard-active
+ytd-video-renderer:has(a[href*="/shorts/"]),
+html.focusguard-active
+ytd-grid-video-renderer:has(a[href*="/shorts/"]) {
+  display: none !important;
+}
+
+/* Hide Shorts tabs */
+html.focusguard-active
+yt-tab-shape[tab-title="Shorts"] {
+  display: none !important;
+}
+
+/* Hide homepage recommendations */
+html.focusguard-active
+ytd-browse[page-subtype="home"] ytd-rich-grid-renderer {
+  display: none !important;
+}
+
+/* Hide related videos */
+html.focusguard-active #related,
+html.focusguard-active #secondary,
+html.focusguard-active
+ytd-watch-next-secondary-results-renderer {
+  display: none !important;
+}
+
+/* Hide end screen recommendations */
+html.focusguard-active .ytp-endscreen-content,
+html.focusguard-active .ytp-ce-element {
+  display: none !important;
+}
+
+/* FocusGuard blocked screen */
+#focusguard-overlay {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 2147483647 !important;
+}
