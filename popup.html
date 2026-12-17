@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FocusGuard</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+  <main class="app">
+
+    <header class="header">
+      <div class="brand">
+        <div class="logo">F</div>
+        <span>FocusGuard</span>
+      </div>
+      <span class="status" id="status">ACTIVE</span>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">YOUR DIGITAL WELLNESS</p>
+      <h1>Stay focused.</h1>
+      <p class="subtitle">
+        Remove distractions. Take control of your time.
+      </p>
+    </section>
+
+    <section class="protection">
+      <div>
+        <h3>Protection</h3>
+        <p>Control website blocking</p>
+      </div>
+
+      <label class="switch">
+        <input type="checkbox" id="enabled">
+        <span class="slider"></span>
+      </label>
+    </section>
+
+    <section class="categories">
+
+      <div class="category">
+        <div class="category-icon">◈</div>
+        <div class="category-info">
+          <h3>Entertainment</h3>
+          <p>Social media and streaming</p>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="entertainment">
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="category">
+        <div class="category-icon">✳</div>
+        <div class="category-info">
+          <h3>Adult content</h3>
+          <p>Explicit websites</p>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="adult">
+          <span class="slider"></span>
+        </label>
+      </div>
+
+    </section>
+
+    <section class="focus-card">
+      <div>
+        <p class="eyebrow">FOCUS SESSION</p>
+        <h2 id="timer">00:00:00</h2>
+        <p id="focusText">Ready to focus?</p>
+      </div>
+
+      <select id="duration">
+        <option value="25">25 min</option>
+        <option value="45">45 min</option>
+        <option value="60">60 min</option>
+        <option value="120">2 hours</option>
+      </select>
+
+      <button id="focusButton">Start focus session</button>
+    </section>
+
+    <footer>
+      <button id="settingsButton">Settings</button>
+      <span>FocusGuard v1.0</span>
+    </footer>
+
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>

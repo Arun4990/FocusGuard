@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FocusGuard Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main class="container">
+
+    <header>
+      <div class="brand">
+        <div class="logo">F</div>
+        <h1>FocusGuard</h1>
+      </div>
+      <p>Manage your digital environment.</p>
+    </header>
+
+    <section class="panel">
+      <h2>YouTube Educational Mode</h2>
+      <p>Only approved educational channels can play videos.</p>
+
+      <div class="setting">
+        <div>
+          <strong>Enable YouTube filtering</strong>
+          <small>Control YouTube restrictions.</small>
+        </div>
+        <input type="checkbox" id="youtubeEnabled" checked>
+      </div>
+
+      <div class="setting">
+        <div>
+          <strong>Block Shorts</strong>
+          <small>Remove distracting short videos.</small>
+        </div>
+        <input type="checkbox" id="blockShorts" checked>
+      </div>
+
+      <div class="setting">
+        <div>
+          <strong>Block homepage recommendations</strong>
+          <small>Hide the homepage video feed.</small>
+        </div>
+        <input type="checkbox" id="blockHomepage" checked>
+      </div>
+
+      <div class="setting">
+        <div>
+          <strong>Block related videos</strong>
+          <small>Hide recommendations beside videos.</small>
+        </div>
+        <input type="checkbox" id="blockRelated" checked>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Approved educational channels</h2>
+
+      <p>
+        Add the channel ID of every educational channel
+        you want to allow.
+      </p>
+
+      <form id="channelForm">
+        <input
+          id="channelInput"
+          type="text"
+          placeholder="UCxxxxxxxxxxxxxxxxxxxxxx"
+          required
+        >
+        <button type="submit">Add channel</button>
+      </form>
+
+      <p class="hint">
+        Open a channel's YouTube page and copy its channel ID
+        from the channel information.
+      </p>
+
+      <p id="message" aria-live="polite"></p>
+
+      <div id="channelList"></div>
+    </section>
+
+    <footer>
+      FocusGuard · Version 2.0
+    </footer>
+
+  </main>
+
+  <script src="options.js"></script>
+</body>
+</html>

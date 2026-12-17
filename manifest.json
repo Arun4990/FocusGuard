@@ -1,0 +1,39 @@
+
+{
+  "manifest_version": 3,
+  "name": "FocusGuard",
+  "version": "2.1.0",
+  "description": "Block distractions and allow educational YouTube channels.",
+  "permissions": [
+    "storage",
+    "declarativeNetRequest",
+    "alarms"
+  ],
+  "host_permissions": [
+    "https://www.youtube.com/*",
+    "http://*/*",
+    "https://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "FocusGuard"
+  },
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "js": [
+        "youtube/youtube.js"
+      ],
+      "css": [
+        "youtube/youtube.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
