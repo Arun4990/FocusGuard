@@ -3,6 +3,9 @@ FocusGuard 🛡️
 FocusGuard is a minimal Chrome extension designed to reduce digital distractions by blocking entertainment and adult websites while allowing educational YouTube content.
 
 Built using HTML, CSS, JavaScript, and Chrome Extension Manifest V3.
+![image alt](https://github.com/Arun4990/FocusGuard/blob/main/1.png)
+![image alt](https://github.com/Arun4990/FocusGuard/blob/main/2.png)
+
 
 ✨ Features
 Website Blocking
