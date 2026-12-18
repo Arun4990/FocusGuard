@@ -18,16 +18,7 @@ const ENTERTAINMENT = [
 ];
 
 const ADULT = [
-  "pornhub.com",
-  "xvideos.com",
-  "xnxx.com",
-  "xhamster.com",
-  "redtube.com",
-  "onlyfans.com",
-  "chaturbate.com",
-  "spankbang.com",
-  "eporner.com",
-  "rule34.xxx"
+  // Add Sites You Want to Block
 ];
 
 const DEFAULT_SETTINGS = {
